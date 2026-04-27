@@ -1,0 +1,120 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:docbook:xslt10-stylesheets:*:*:*:*:*:*:*:*",
+      "reason": "github docbook/xslt10-stylesheets"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:docbook5-style-xsl:docbook5-style-xsl:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "libxml2 >= 2.4.8"
+    ],
+    "Conflicts": [
+      "passivetex < 1.21"
+    ],
+    "Provides": [
+      "docbook-xsl-ns = 1.79.2"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/docbook5-style-xsl@1.79.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "4503158fb460190afae2480b6bffcc70140f00978a1dd647e58797421c911557",
+  "metadata_format": 2,
+  "package_dir": "docbook5-style-xsl",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/docbook5-style-xsl.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "docbook-xsl-1.79.2.tar.bz2",
+        "gost12": "64433199943889a4b27b294b6bc005fa4b37d1cdcdce1848de29719a00b36e8d",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "docbook-xsl-1.79.2.tar.bz2",
+        "remote_url": "https://github.com/docbook/xslt10-stylesheets/releases/download/release%2F1.79.2/docbook-xsl-1.79.2.tar.bz2",
+        "sha256": "316524ea444e53208a2fb90eeb676af755da96e1417835ba5f5eb719c81fa371",
+        "size": 23404486,
+        "token": "https://github.com/docbook/xslt10-stylesheets/releases/download/release%2F1.79.2/docbook-xsl-1.79.2.tar.bz2",
+        "wanted": "docbook-xsl-1.79.2.tar.bz2"
+      },
+      {
+        "dst_name": "docbook-xsl-1.79.2-stack_fix-1.patch",
+        "gost12": "80dc5ad43885c20738ecfc4a54d7fb2ab4b27207e92989985a350427f7b43c60",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "docbook-xsl-1.79.2-stack_fix-1.patch",
+        "remote_url": "https://www.linuxfromscratch.org/patches/blfs/12.4/docbook-xsl-1.79.2-stack_fix-1.patch",
+        "sha256": "a92c39715c54949ba9369add1809527b8f155b7e2a2b2e30cb4b39ee715f2e30",
+        "size": 1744,
+        "token": "https://www.linuxfromscratch.org/patches/blfs/12.4/docbook-xsl-1.79.2-stack_fix-1.patch",
+        "wanted": "docbook-xsl-1.79.2-stack_fix-1.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.79.2-1",
+    "gost12": "18cb90047586f86527db6c74d8190aeb311d8e046cc22c96b6696019dd2f073d",
+    "license": "LicenseRef-Callaway-MIT AND LicenseRef-Callaway-MPLv1.1",
+    "name_tag": "docbook5-style-xsl",
+    "preprocessed_sha256": "1499e79571c518c8133b75e16a4c4a17a63f28bd2201e40ebbc49a8a36992ca6",
+    "release": "1",
+    "sha256": "115d22c9611435968fef7c257d0639d17546a87c98a11d560d3c85f783e6263f",
+    "summary": "XSL stylesheets for transforming DocBook 5 documents into various formats",
+    "url": "https://github.com/docbook/xslt10-stylesheets",
+    "version": "1.79.2"
+  },
+  "upstream_hints": {
+    "github": [
+      "docbook/xslt10-stylesheets"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "www.linuxfromscratch.org"
+    ]
+  }
+}

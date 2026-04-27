@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/docbook/xslt10-stylesheets"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-Callaway-MIT AND LicenseRef-Callaway-MPLv1.1"
+          }
+        }
+      ],
+      "name": "docbook5-style-xsl",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "docbook5-style-xsl"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.79.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "115d22c9611435968fef7c257d0639d17546a87c98a11d560d3c85f783e6263f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4503158fb460190afae2480b6bffcc70140f00978a1dd647e58797421c911557"
+        }
+      ],
+      "purl": "pkg:rpm/docbook5-style-xsl@1.79.2-1",
+      "type": "library",
+      "version": "1.79.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "316524ea444e53208a2fb90eeb676af755da96e1417835ba5f5eb719c81fa371"
+        }
+      ],
+      "name": "docbook-xsl-1.79.2.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/docbook/xslt10-stylesheets/releases/download/release%2F1.79.2/docbook-xsl-1.79.2.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "docbook-xsl-1.79.2.tar.bz2"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a92c39715c54949ba9369add1809527b8f155b7e2a2b2e30cb4b39ee715f2e30"
+        }
+      ],
+      "name": "docbook-xsl-1.79.2-stack_fix-1.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.linuxfromscratch.org/patches/blfs/12.4/docbook-xsl-1.79.2-stack_fix-1.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "docbook-xsl-1.79.2-stack_fix-1.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/docbook/xslt10-stylesheets"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-Callaway-MIT AND LicenseRef-Callaway-MPLv1.1"
+          }
+        }
+      ],
+      "name": "docbook5-style-xsl",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "docbook5-style-xsl"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.79.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "115d22c9611435968fef7c257d0639d17546a87c98a11d560d3c85f783e6263f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4503158fb460190afae2480b6bffcc70140f00978a1dd647e58797421c911557"
+        }
+      ],
+      "purl": "pkg:rpm/docbook5-style-xsl@1.79.2-1",
+      "type": "library",
+      "version": "1.79.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

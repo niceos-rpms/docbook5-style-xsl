@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "docbook-xsl-1.79.2.tar.bz2",
+      "gost12": "64433199943889a4b27b294b6bc005fa4b37d1cdcdce1848de29719a00b36e8d",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "docbook-xsl-1.79.2.tar.bz2",
+      "remote_url": "https://github.com/docbook/xslt10-stylesheets/releases/download/release%2F1.79.2/docbook-xsl-1.79.2.tar.bz2",
+      "sha256": "316524ea444e53208a2fb90eeb676af755da96e1417835ba5f5eb719c81fa371",
+      "size": 23404486,
+      "token": "https://github.com/docbook/xslt10-stylesheets/releases/download/release%2F1.79.2/docbook-xsl-1.79.2.tar.bz2",
+      "wanted": "docbook-xsl-1.79.2.tar.bz2"
+    },
+    {
+      "dst_name": "docbook-xsl-1.79.2-stack_fix-1.patch",
+      "gost12": "80dc5ad43885c20738ecfc4a54d7fb2ab4b27207e92989985a350427f7b43c60",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "docbook-xsl-1.79.2-stack_fix-1.patch",
+      "remote_url": "https://www.linuxfromscratch.org/patches/blfs/12.4/docbook-xsl-1.79.2-stack_fix-1.patch",
+      "sha256": "a92c39715c54949ba9369add1809527b8f155b7e2a2b2e30cb4b39ee715f2e30",
+      "size": 1744,
+      "token": "https://www.linuxfromscratch.org/patches/blfs/12.4/docbook-xsl-1.79.2-stack_fix-1.patch",
+      "wanted": "docbook-xsl-1.79.2-stack_fix-1.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "docbook5-style-xsl",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.79.2-1",
+    "name": "docbook5-style-xsl",
+    "release": "1",
+    "version": "1.79.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "docbook5-style-xsl.spec",
+    "gost12": "18cb90047586f86527db6c74d8190aeb311d8e046cc22c96b6696019dd2f073d",
+    "preprocessed_sha256": "1499e79571c518c8133b75e16a4c4a17a63f28bd2201e40ebbc49a8a36992ca6",
+    "sha256": "115d22c9611435968fef7c257d0639d17546a87c98a11d560d3c85f783e6263f"
+  }
+}
